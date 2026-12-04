@@ -16,7 +16,7 @@ export default function Pagina() {
           <div className="container inicio-conteudo">
             <div>
               <h1>Restaurante Grilos</h1>
-              <p className="frase-casa">Comida caseira, mesa de família</p>
+              <p className="frase-casa">A melhor comida do bairro Vila Clementino</p>
               <a className="botao" href="#reservas">Reservar mesa</a>
             </div>
             <img src="/imagens/hero.jpg" alt="Salão do Restaurante Grilos" />
@@ -80,7 +80,7 @@ export default function Pagina() {
       </main>
 
       <footer className="rodape">
-        <p>Restaurante Grilos — Comida caseira, mesa de família</p>
+        <p>Restaurante Grilos — A melhor comida do bairro Vila Clementino</p>
       </footer>
     </>
   );

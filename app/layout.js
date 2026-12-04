@@ -3,7 +3,7 @@ import "./globals.css";
 
 // Título e favicon. Nada vem da internet (ADR 0001).
 export const metadata = {
-  title: "Restaurante Grilos — Comida caseira, mesa de família",
+  title: "Restaurante Grilos — A melhor comida do bairro Vila Clementino",
   icons: {
     icon: "/imagens/logo.png",
   },
