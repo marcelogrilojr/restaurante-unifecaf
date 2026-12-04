@@ -1,0 +1,23 @@
+# pacotes e arquivos gerados
+node_modules/
+.next/
+out/
+
+# segredos: NUNCA vão para o GitHub
+.env
+.env.*
+!.env.example
+
+# dados temporários do Supabase CLI
+supabase/.temp/
+supabase/.branches/
+
+# arquivos temporários do agente
+.tmp/
+
+# Vercel (próxima aula)
+.vercel
+
+# sistema
+.DS_Store
+Thumbs.db
